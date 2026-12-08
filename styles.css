@@ -465,3 +465,41 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .deployment-card { display: flex; }.deployment-card__visual { height: 170px; min-height: 170px; border-radius: 16px 16px 0 0; }.deployment-card__body { width: 100%; padding: 20px 21px 22px; }.deploy-cloud-window { width: 64%; min-width: 195px; }.deploy-hybrid-scene { width: 84%; }.deploy-endpoint { width: 39%; padding: 9px; }.deploy-float--cloud { left: 6%; bottom: 13%; }.deploy-float--cloud-two { right: 7%; top: 17%; }.deploy-float--hybrid { right: 5%; bottom: 5%; }.deploy-float--onsite { right: 5%; bottom: 12%; }
   .client-logo-wall { padding: 12px; gap: 8px; grid-auto-rows: 92px; }.client-logo { padding: 10px; font-size: 15px; }.client-logo--feature { padding-inline: 12px; gap: 9px; font-size: 18px; }.client-logo--feature::before { width: 32px; height: 32px; flex-basis: 32px; font-size: 12px; }
 }
+
+/* Bring the profile's actual client logos into the same orbit language as partners. */
+.client-network { position: relative; min-height: 495px; display: grid; place-items: center; overflow: hidden; isolation: isolate; background: radial-gradient(ellipse at 50% 50%,rgba(7,143,193,.045),transparent 48%); }
+.client-network::before { content: ""; position: absolute; z-index: -2; width: 210px; height: 210px; border-radius: 50%; background: radial-gradient(circle,rgba(7,143,193,.12),rgba(25,143,77,.035) 62%,transparent 74%); }
+.client-network__orbit { position: absolute; z-index: -1; width: 78%; height: 67%; border: 1px solid rgba(7,143,193,.17); border-radius: 50%; transform: rotate(-17deg); animation: orbitTurn 46s linear infinite; }
+.client-network__orbit--two { width: 91%; height: 82%; border-color: rgba(25,143,77,.14); transform: rotate(21deg); animation-duration: 58s; animation-direction: reverse; }
+.client-network__core { width: 122px; height: 122px; display: flex; flex-direction: column; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.9); border-radius: 36px; color: #fff; background: linear-gradient(145deg,#078fc1,#087da5 58%,#198f4d); box-shadow: 0 20px 46px rgba(7,125,165,.22),0 0 0 12px rgba(7,143,193,.055); transform: rotate(-5deg); }
+.client-network__core::before { content: ""; position: absolute; inset: 8px; border: 1px solid rgba(255,255,255,.22); border-radius: 28px; }
+.client-network__core span { position: relative; font-size: 14px; font-weight: 850; letter-spacing: .12em; }.client-network__core small { position: relative; margin-top: 5px; color: rgba(255,255,255,.8); font-size: 7px; font-weight: 750; letter-spacing: .16em; }
+.client-token { position: absolute; z-index: 1; width: clamp(90px,12vw,142px); height: 66px; display: grid; place-items: center; padding: 9px 12px; overflow: hidden; border: 1px solid rgba(216,229,232,.94); border-radius: 14px; background: rgba(255,255,255,.94); box-shadow: 0 10px 23px rgba(25,57,65,.1),inset 0 1px 0 rgba(255,255,255,.95); animation: tokenFloat 6.5s ease-in-out infinite; transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+.client-token:hover { z-index: 3; border-color: rgba(7,143,193,.33); box-shadow: 0 16px 29px rgba(25,57,65,.16); transform: translate(-50%,-50%) scale(1.06); translate: 0 -4px; }
+.client-token img { width: 100%; max-width: 100%; max-height: 46px; object-fit: contain; }
+.client-token--a { left: 50%; top: 7%; transform: translate(-50%,-50%); animation-delay: -.3s; }
+.client-token--b { left: 76%; top: 11%; transform: translate(-50%,-50%); animation-delay: -1.8s; }
+.client-token--c { left: 89%; top: 26%; transform: translate(-50%,-50%); animation-delay: -3.1s; }
+.client-token--d { left: 93%; top: 50%; transform: translate(-50%,-50%); animation-delay: -2.2s; }
+.client-token--e { left: 89%; top: 74%; transform: translate(-50%,-50%); animation-delay: -4.4s; }
+.client-token--f { left: 76%; top: 89%; transform: translate(-50%,-50%); animation-delay: -1.2s; }
+.client-token--g { left: 50%; top: 93%; transform: translate(-50%,-50%); animation-delay: -3.6s; }
+.client-token--h { left: 24%; top: 89%; transform: translate(-50%,-50%); animation-delay: -2.7s; }
+.client-token--i { left: 11%; top: 74%; transform: translate(-50%,-50%); animation-delay: -.9s; }
+.client-token--j { left: 7%; top: 50%; transform: translate(-50%,-50%); animation-delay: -4.7s; }
+.client-token--k { left: 11%; top: 26%; transform: translate(-50%,-50%); animation-delay: -2.5s; }
+.client-token--l { left: 24%; top: 11%; transform: translate(-50%,-50%); animation-delay: -1.5s; }
+@media (max-width: 1000px) {
+  .client-network { min-height: 465px; }.client-token { width: clamp(82px,13vw,126px); height: 60px; padding: 8px 10px; }.client-token img { max-height: 42px; }
+}
+@media (max-width: 760px) {
+  .client-network { min-height: 500px; margin-inline: -8px; }.client-network__orbit { width: 77%; height: 65%; }.client-network__orbit--two { width: 91%; height: 81%; }
+  .client-network__core { width: 104px; height: 104px; border-radius: 31px; }.client-network__core::before { border-radius: 24px; }.client-network__core span { font-size: 12px; }.client-network__core small { font-size: 6px; }
+  .client-token { width: clamp(70px,17vw,104px); height: 58px; padding: 7px; border-radius: 12px; }.client-token img { max-height: 42px; }
+  .client-token--a { left: 50%; top: 7%; }.client-token--b { left: 76%; top: 11%; }.client-token--c { left: 88%; top: 26%; }.client-token--d { left: 88%; top: 50%; }.client-token--e { left: 88%; top: 74%; }.client-token--f { left: 76%; top: 89%; }.client-token--g { left: 50%; top: 93%; }.client-token--h { left: 24%; top: 89%; }.client-token--i { left: 12%; top: 74%; }.client-token--j { left: 12%; top: 50%; }.client-token--k { left: 12%; top: 26%; }.client-token--l { left: 24%; top: 11%; }
+}
+@media (max-width: 460px) {
+  .client-network { min-height: 455px; margin-inline: -5px; }.client-network__core { width: 88px; height: 88px; border-radius: 27px; }.client-network__core::before { border-radius: 20px; }.client-network__core span { font-size: 10px; }.client-network__core small { font-size: 5px; }
+  .client-token { width: 74px; height: 52px; padding: 6px; border-radius: 10px; }.client-token img { max-height: 38px; }
+  .client-token--a { top: 7%; left: 50%; }.client-token--b { top: 11%; left: 76%; }.client-token--c { top: 26%; left: 88%; }.client-token--d { top: 50%; left: 88%; }.client-token--e { top: 74%; left: 88%; }.client-token--f { top: 89%; left: 76%; }.client-token--g { top: 93%; left: 50%; }.client-token--h { top: 89%; left: 24%; }.client-token--i { top: 74%; left: 12%; }.client-token--j { top: 50%; left: 12%; }.client-token--k { top: 26%; left: 12%; }.client-token--l { top: 11%; left: 24%; }
+}
