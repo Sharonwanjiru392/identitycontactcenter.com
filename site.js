@@ -42,6 +42,11 @@ if (year) year.textContent = String(new Date().getFullYear());
 
 const contactForm = document.querySelector("[data-contact-form]");
 const status = document.querySelector("[data-form-status]");
+const interestSelect = document.querySelector("#interest");
+
+if (interestSelect && new URLSearchParams(window.location.search).get("interest") === "demo") {
+  interestSelect.value = "Request a demo";
+}
 
 if (contactForm) {
   contactForm.addEventListener("submit", (event) => {
