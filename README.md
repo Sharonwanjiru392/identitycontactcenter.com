@@ -4,7 +4,7 @@ This static website uses HTML, CSS and JavaScript. Open `index.html` in a browse
 
 ## Pages
 
-- Home, solutions, about, contact and products.
+- Home, solutions, about, contact, products and Conversation Relay, a short interactive channel-routing game.
 - Products covers GSM gateways, office phones and business SMS services.
 - Home features selected clients and technology partners from the company profile.
 
@@ -16,3 +16,4 @@ This static website uses HTML, CSS and JavaScript. Open `index.html` in a browse
 - Demo buttons open a short enquiry form; the demo option is preselected.
 - The contact form prepares an email to `business@identitycontactcenter.com` in the visitor's email app; it does not send to a server.
 - Product enquiry links open prepared emails to the same address.
+- Conversation Relay runs entirely in the browser and does not collect visitor data.
